@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Portal</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .main-container {
+      flex: 1;
+      display: flex;
+    }
+
+    .sidebar {
+      width: 240px;
+      background-color: #0d6efd;
+      color: white;
+      min-height: 100vh;
+    }
+
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      display: block;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background-color: #0b5ed7;
+    }
+
+    .main-content {
+      flex: 1;
+      padding: 20px;
+      background-color: #f8f9fa;
+    }
+
+    footer {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <nav class="navbar navbar-dark bg-primary">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Student Portal</a>
+      <span class="navbar-text text-white">
+        Welcome, John
+      </span>
+    </div>
+  </nav>
+
+  <!-- Main Layout -->
+  <div class="main-container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h5 class="p-3">Navigation</h5>
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Courses</a>
+      <a href="#">Grades</a>
+      <a href="#">Schedule</a>
+      <a href="#">Messages</a>
+      <a href="#" class="text-danger">Logout</a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+      <h2>Dashboard</h2>
+      <div class="row mt-4">
+        <div class="col-md-4 mb-3">
+          <div class="card border-primary">
+            <div class="card-body">
+              <h5 class="card-title">Total Courses</h5>
+              <p class="card-text display-6">5</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card border-success">
+            <div class="card-body">
+              <h5 class="card-title">GPA</h5>
+              <p class="card-text display-6">3.8</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card border-warning">
+            <div class="card-body">
+              <h5 class="card-title">Upcoming Classes</h5>
+              <p class="card-text display-6">2 Today</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card mt-4">
+        <div class="card-body">
+          <h5 class="card-title">Announcements</h5>
+          <ul>
+            <li>New semester starts Sept 5</li>
+            <li>Exam schedule released</li>
+            <li>Course registration ends August 20</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Student Portal. All rights reserved.
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
